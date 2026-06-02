@@ -1,0 +1,1418 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Antoine UTMB 2026//Plan Entrainement Calibre Garmin//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🏔 UTMB Nice 2026 — Antoine
+X-WR-TIMEZONE:Europe/Paris
+X-WR-CALDESC:Plan entrainement UTMB Nice 100M — 19 semaines — Calibre 886 jours Garmin — Nutrimuscle integre
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-lun-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260525T060000
+DTEND;TZID=Europe/Paris:20260525T071500
+SUMMARY:✅ S1 · Course Z2 — 12km
+DESCRIPTION:RÉALISÉ ✅ | FC 142/156 · allure 6:07/km\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260525T160000
+DTEND;TZID=Europe/Paris:20260525T164500
+SUMMARY:✅ S1 · Salle — Poitrine+Triceps+Core
+DESCRIPTION:RÉALISÉ ✅ | Séance effectuée\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260527T190000
+DTEND;TZID=Europe/Paris:20260527T201000
+SUMMARY:✅ S1 · Course Z2 — 11.6km
+DESCRIPTION:RÉALISÉ ✅ | FC 147/162 · allure 5:27/km (légère dérive Z3 chaleur 32°C)\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260528T190000
+DTEND;TZID=Europe/Paris:20260528T200500
+SUMMARY:✅ S1 · Course Z2 — 11km
+DESCRIPTION:RÉALISÉ ✅ | FC 142/157 · allure 5:48/km\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260529T070000
+DTEND;TZID=Europe/Paris:20260529T072000
+SUMMARY:✅ S1 · Abdos léger pré-Alpes
+DESCRIPTION:RÉALISÉ ✅ | Circuit 2 tours doux\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-sam-alpes-am
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260530T060000
+DTEND;TZID=Europe/Paris:20260530T074000
+SUMMARY:✅ S1 · 🏔 Alpes matin — 14.2km +623m
+DESCRIPTION:RÉALISÉ ✅ | FC 158/180\\n5 règles de descente : petits pas rapides · avant-pied · regard 3-5m · bras ouverts · genoux fléchis\\n🥤 AVANT: Collagène 10g + eau tiède + citron
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-sam-alpes-pm
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260530T130000
+DTEND;TZID=Europe/Paris:20260530T151000
+SUMMARY:✅ S1 · 🏔 Alpes après-midi — 17.7km +645m
+DESCRIPTION:RÉALISÉ ✅ | FC 151/173\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s1-dim-alpes
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260531T070000
+DTEND;TZID=Europe/Paris:20260531T095500
+SUMMARY:✅ S1 · 🏔 Alpes J+1 — 14.7km +1081m
+DESCRIPTION:RÉALISÉ ✅ | FC 132/155 — excellent Z2 malgré BB 34\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260601T061000
+DTEND;TZID=Europe/Paris:20260601T065000
+SUMMARY:🚨 S2 · Salle — Récup profonde (–40%)
+DESCRIPTION:BB 34 · FCR 53 · RÉCUP URGENTE\\nPec deck 2×10 · Tirage 2×10 · Épaules 2×10 · Face pull 2×15 · Squats excentriques 2×8 · Gainage 2×40s\\n🚫 ZÉRO plyo · ZÉRO échec musculaire\\n⌚ Si BB < 45 ce matin: mobilité uniquement\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260602T061000
+DTEND;TZID=Europe/Paris:20260602T065000
+SUMMARY:🚨 S2 · Salle — Dos/Biceps léger
+DESCRIPTION:Tirage 2×10 · Curl 2×12 · Gainage latéral 2×35s · Mobilité 15min\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260602T190000
+DTEND;TZID=Europe/Paris:20260602T200500
+SUMMARY:🚨 S2 · Footing Z1 — 10km
+DESCRIPTION:FC < 140 bpm · > 6:30/km · Quais de Seine\\n⌚ Si BB < 45 ce soir: marche 45min à la place\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-mer-depart
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260603T070000
+DTEND;TZID=Europe/Paris:20260603T080000
+SUMMARY:🇬🇧 Départ Londres 7h
+DESCRIPTION:Pas de salle. ZMB dans le sac de voyage.\\n🥤 MATIN: Collagène 10g si emporté\\n💊 SOIR: ZMB dans le sac de voyage — TOUJOURS
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-mer-run-ldn
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260603T190000
+DTEND;TZID=Europe/Paris:20260603T204000
+SUMMARY:🇬🇧 S2 · Run Londres Z2 — 14-16km
+DESCRIPTION:Thames Path: Westminster → Tower Bridge A/R ≈ 14km\\n18°C · FC 139-152 bpm · Veste légère (35% pluie)\\nAllure attendue: 5:30-6:00/km\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-jeu-salle-ldn
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260604T070000
+DTEND;TZID=Europe/Paris:20260604T075000
+SUMMARY:🇬🇧 S2 · Salle Londres — Fonctionnel+Core
+DESCRIPTION:Haut du corps + core descente (grosse salle Londres)\\nDéveloppé couché machine 4×10 · Rowing 3×10 · Épaules 3×10 · Face pull 3×15 · Curl 3×10\\nSquats excentriques step 3×8 (5sec) · Leg curl excentrique 3×8 · Gainage 2×45s\\n🚫 Pas de plyo (récup urgente)\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-ven-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260605T061000
+DTEND;TZID=Europe/Paris:20260605T065000
+SUMMARY:🚨 S2 · Salle — Épaules + Mobilité
+DESCRIPTION:Épaules machine 3×8 · Face pull 2×15 · Foam roller quadriceps 4min · Mobilité cheville 5min · Psoas 60s × 2\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-sam-trail
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260606T080000
+DTEND;TZID=Europe/Paris:20260606T095000
+SUMMARY:🚨 S2 · Trail doux — 14km
+DESCRIPTION:FC < 148 bpm · Fontainebleau ou Meudon\\n⌚ Si BB < 45 ce matin: marche 1h à la place\\nObserver: descentes plus fluides qu'avant les Alpes?\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s2-dim-repos
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:😴 S2 · Repos
+DESCRIPTION:Repos complet. Mobilité 20min si envie.\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260608T061000
+DTEND;TZID=Europe/Paris:20260608T065000
+SUMMARY:S3 · Salle — Poitrine+Triceps+Core
+DESCRIPTION:Charge normale · Squats excentriques 3×10 · Stepdown 2×12\\n⌚ FCR ≤ 51 → 42km cette semaine | FCR > 52 → 35km\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260609T061000
+DTEND;TZID=Europe/Paris:20260609T065000
+SUMMARY:S3 · Salle — Dos+Biceps+Plyo
+DESCRIPTION:Box jumps 3×8 · Depth jumps 3×6 · Reprise progressive\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260609T190000
+DTEND;TZID=Europe/Paris:20260609T201800
+SUMMARY:S3 · Course Z2 — 13km
+DESCRIPTION:FC 139-153 · Quais de Seine · Allure ~5:30-6:00/km\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260610T061000
+DTEND;TZID=Europe/Paris:20260610T065000
+SUMMARY:S3 · Salle — Épaules+Trapèzes
+DESCRIPTION:Programme standard\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260610T190000
+DTEND;TZID=Europe/Paris:20260610T201800
+SUMMARY:S3 · Course Z2 + escaliers — 13km
+DESCRIPTION:6-8 séries escaliers · Descentes: 5 règles\\nFC globale Z2 · Z3 acceptable dans les montées\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260611T061000
+DTEND;TZID=Europe/Paris:20260611T065000
+SUMMARY:S3 · Salle — Fonctionnel+Proprio
+DESCRIPTION:Presse cuisses · Leg curl excentrique · Hip thrust · Mollets · Balance board\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260611T190000
+DTEND;TZID=Europe/Paris:20260611T200200
+SUMMARY:S3 · Footing récup — 10km
+DESCRIPTION:FC < 148 bpm\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260612T070000
+DTEND;TZID=Europe/Paris:20260612T072000
+SUMMARY:S3 · Abdos 20min — 3 tours
+DESCRIPTION:Programme complet · 3 tours · 90s repos entre tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-sam-long
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260613T080000
+DTEND;TZID=Europe/Paris:20260613T104000
+SUMMARY:S3 · Trail Fontainebleau — 22km +280m
+DESCRIPTION:FC 140-152 · 5 règles descente · Observer progrès vs Alpes S1\\nAllure terrain attendue: 5:45-6:30/km\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s3-dim-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260614T090000
+DTEND;TZID=Europe/Paris:20260614T095000
+SUMMARY:S3 · Footing récup — 8km
+DESCRIPTION:FC < 140 bpm\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260615T061000
+DTEND;TZID=Europe/Paris:20260615T065000
+SUMMARY:S4 · Salle — Poitrine+Triceps (+charge)
+DESCRIPTION:Charges +5-10% vs S3\\n⌚ FCR ≤ 50 → Z3 autorisé cette semaine\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260616T061000
+DTEND;TZID=Europe/Paris:20260616T065000
+SUMMARY:S4 · Salle — Dos+Biceps+Plyo
+DESCRIPTION:Box jumps 3×8 hauteur+ · Depth jumps 3×6\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260616T190000
+DTEND;TZID=Europe/Paris:20260616T202500
+SUMMARY:S4 · Course + escaliers — 14km
+DESCRIPTION:8-10 séries escaliers · Descentes: accélérer légèrement vs S3\\nFC globale Z2 · Z3 dans les montées\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260617T061000
+DTEND;TZID=Europe/Paris:20260617T065000
+SUMMARY:S4 · Salle — Épaules+Trapèzes (+charge)
+DESCRIPTION:Programme standard +charge\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260617T190000
+DTEND;TZID=Europe/Paris:20260617T203500
+SUMMARY:S4 · Tempo 3×12min Z3 — 16km
+DESCRIPTION:FC 155-162 · ~5:00-5:10/km · Échauffement 15min · 3×12min Z3 · 4min récup entre blocs\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260618T061000
+DTEND;TZID=Europe/Paris:20260618T065000
+SUMMARY:S4 · Salle — Fonctionnel+Proprio
+DESCRIPTION:Charges + sur tous les exercices\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260618T190000
+DTEND;TZID=Europe/Paris:20260618T200800
+SUMMARY:S4 · Footing récup — 11km
+DESCRIPTION:FC < 140 bpm\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260619T070000
+DTEND;TZID=Europe/Paris:20260619T072000
+SUMMARY:S4 · Abdos 20min +
+DESCRIPTION:Dragon flag 5× · L-sit 20s · Ab wheel 10× · 3 tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-sam-long
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260620T080000
+DTEND;TZID=Europe/Paris:20260620T110800
+SUMMARY:S4 · Trail Fontainebleau — 25km +400m
+DESCRIPTION:Descentes répétées · 300-400m cumulés · FC 140-152\\nAllure terrain: 5:45-6:30/km · Gel 45min et 90min\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s4-dim-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260621T090000
+DTEND;TZID=Europe/Paris:20260621T095500
+SUMMARY:S4 · Footing récup — 9km
+DESCRIPTION:FC < 140 bpm\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260622T061000
+DTEND;TZID=Europe/Paris:20260622T065000
+SUMMARY:S5 · Salle — Poitrine+Triceps (charge max Base)
+DESCRIPTION:Nordic hamstring leg curl 3×6 · Stepdown lesté 3×12\\n⌚ FCR ≤ 50 avant intervalles Z4 mardi\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260623T061000
+DTEND;TZID=Europe/Paris:20260623T065000
+SUMMARY:S5 · Salle — Dos+Biceps+Plyo avancée
+DESCRIPTION:Depth jumps 3×6 · Lateral bounds 3×8\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260623T190000
+DTEND;TZID=Europe/Paris:20260623T201500
+SUMMARY:S5 · Intervalles Z4 — 4×8min
+DESCRIPTION:FC 162-170 · ~4:40-4:55/km · 3min trot récup entre blocs\\n⌚ Si FCR > 50 ce soir → remplacer par tempo Z3 3×12min\\n\\n🥤 POST-COURSE: Whey 25g (effort intense)\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260624T061000
+DTEND;TZID=Europe/Paris:20260624T065000
+SUMMARY:S5 · Salle — Épaules+Trapèzes (max Base)
+DESCRIPTION:Programme standard charge max\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260624T190000
+DTEND;TZID=Europe/Paris:20260624T202500
+SUMMARY:S5 · Course Z2 + escaliers ×12 — 14km
+DESCRIPTION:Descentes 70-80% vitesse naturelle\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260625T061000
+DTEND;TZID=Europe/Paris:20260625T065000
+SUMMARY:S5 · Salle — Fonctionnel+Proprio avancé
+DESCRIPTION:Leg curl excentrique 4×8 · Balance board 3×30s\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260625T190000
+DTEND;TZID=Europe/Paris:20260625T202500
+SUMMARY:S5 · Footing Z2 — 14km
+DESCRIPTION:FC 139-152\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260626T070000
+DTEND;TZID=Europe/Paris:20260626T072000
+SUMMARY:S5 · Abdos 20min + charge
+DESCRIPTION:Ab wheel 10× · Dragon flag 6× · L-sit 25s · 3 tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-sam-long
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260627T080000
+DTEND;TZID=Europe/Paris:20260627T112000
+SUMMARY:S5 · Trail 28km — descentes répétées
+DESCRIPTION:2-3 descentes × 3-4 fois · ~400-500m cumulés\\nFC 139-152 · Gel 45min et 90min · Allure terrain: 5:50-6:30/km\\n⌚ BB > 72 samedi matin → sortir | BB < 55 → 20km\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s5-dim-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260628T090000
+DTEND;TZID=Europe/Paris:20260628T100800
+SUMMARY:S5 · Footing récup — 11km
+DESCRIPTION:FC < 143 bpm\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260629T061000
+DTEND;TZID=Europe/Paris:20260629T065000
+SUMMARY:S6 · Salle — Volume réduit pré-Ultra
+DESCRIPTION:Charges -30% · Pec deck 3×8 · Tirage 3×8 · Gainage 2×40s\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260630T061000
+DTEND;TZID=Europe/Paris:20260630T065000
+SUMMARY:S6 · Salle — Dos/Biceps léger
+DESCRIPTION:Tirage 3×8 · Curl 3×10 · ZÉRO plyo\\n⚠️ DERNIÈRE CRÉATINE avant Ultra Marin\\n\\n🥤 AVANT SALLE: Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g uniquement (pas de Créatine)\\n💊 SOIR: ZMB\\n⚠️ Créatine 5g ce soir dans eau = DERNIER AVANT ULTRA
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260630T190000
+DTEND;TZID=Europe/Paris:20260630T200200
+SUMMARY:S6 · Footing Z1 — 10km (dernier avant Ultra)
+DESCRIPTION:FC < 143 bpm · Dernier run avant Ultra Marin\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260701T061000
+DTEND;TZID=Europe/Paris:20260701T065000
+SUMMARY:S6 · Salle — Épaules + Mobilité
+DESCRIPTION:Épaules 3×8 léger · Foam roller mollets · Mobilité 20min\\n⚠️ PAS DE CRÉATINE à partir de maintenant\\n\\n🥤 AVANT SALLE: Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g uniquement\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260702T061000
+DTEND;TZID=Europe/Paris:20260702T065000
+SUMMARY:S6 · Salle — Activation légère
+DESCRIPTION:Presse cuisses 2×8 · Hip thrust 2×10 · Balance 2×30s · ZÉRO charge lourde\\n⚠️ PAS DE CRÉATINE\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-ven-repos
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:🚗 S6 · Repos + départ Vannes
+DESCRIPTION:Repos total · Voyage à Vannes · Repas glucides le soir · Coucher 21h\\n⚠️ PAS DE CRÉATINE\\n\\n🥤 MATIN: Collagène 10g\\n💊 SOIR: ZMB dernier soir avant Ultra
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-sam-ultra
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260704T110000
+DTEND;TZID=Europe/Paris:20260705T120000
+SUMMARY:🎯 S6 · Ultra Marin off — DÉPART 11h
+DESCRIPTION:143.5km +1159m · Golfe du Morbihan · Terrain plat côtier\\nObjectif finisher 22-26h · FC ≤ 155 bpm · 80g glucides/h\\nTraversée en bateau ~mi-parcours\\n\\n🍌 PENDANT: Gels + électrolytes uniquement · PAS de Whey ni Créatine\\n☕ Cola après km 80 · Café nocturne 2-3h du matin
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s6-dim-arrivee
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260705T090000
+DTEND;TZID=Europe/Paris:20260705T140000
+SUMMARY:🎯 S6 · Ultra Marin — Arrivée estimée 9h-14h
+DESCRIPTION:Récupération immédiate · Manger salé + sucré · Dormir dès que possible\\n\\n🥤 POST-ARRIVÉE (dans les 30min): Whey 30g + Créatine 5g — REPRENDRE IMMÉDIATEMENT\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260706T061000
+DTEND;TZID=Europe/Paris:20260706T065000
+SUMMARY:😴 S7 · Salle — Volume minimal post-Ultra
+DESCRIPTION:Charges -40% · Haut du corps léger · ZÉRO plyo · ZÉRO charge lourde\\nPost-KOSCI pattern: FCR revient < 50 en 5 jours\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260707T061000
+DTEND;TZID=Europe/Paris:20260707T065000
+SUMMARY:😴 S7 · Salle — Dos/Biceps très léger
+DESCRIPTION:Tirage 2×8 · Curl 2×10\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260707T190000
+DTEND;TZID=Europe/Paris:20260707T200500
+SUMMARY:😴 S7 · Footing Z1 — 10km
+DESCRIPTION:FC < 140 · Si jambes lourdes: marche 45min\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260708T061000
+DTEND;TZID=Europe/Paris:20260708T065000
+SUMMARY:😴 S7 · Salle — Épaules + Mobilité
+DESCRIPTION:Foam roller full corps 15min prioritaire\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260709T061000
+DTEND;TZID=Europe/Paris:20260709T065000
+SUMMARY:😴 S7 · Salle — Mobilité complète
+DESCRIPTION:Foam roller 10min · Étirements 20min · Proprio légère 10min\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260709T190000
+DTEND;TZID=Europe/Paris:20260709T205000
+SUMMARY:😴 S7 · Footing Z1 — 18km
+DESCRIPTION:FC < 143 · Si BB > 65 ce matin: derniers 5km à FC 150 autorisé\\n\\n🥤 POST-COURSE: Whey 25g + Créatine 5g (reprendre)\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260710T070000
+DTEND;TZID=Europe/Paris:20260710T071500
+SUMMARY:😴 S7 · Abdos légers — 15min
+DESCRIPTION:2 tours sans poids\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-sam-trail
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260711T080000
+DTEND;TZID=Europe/Paris:20260711T101000
+SUMMARY:😴 S7 · Trail doux — 18km
+DESCRIPTION:Allure libre · Meudon ou Fontainebleau · Pas de pression FC\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s7-dim-repos
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:😴 S7 · Repos
+DESCRIPTION:\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260713T061000
+DTEND;TZID=Europe/Paris:20260713T065000
+SUMMARY:S8 · Salle — Poitrine+Triceps (Build)
+DESCRIPTION:Charges supérieures à Phase Base · Nordic hamstring 3×8\\n⌚ FCR < 50 + BB > 75 → 58km | FCR > 51 → 48km\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260714T061000
+DTEND;TZID=Europe/Paris:20260714T065000
+SUMMARY:S8 · Salle — Dos+Biceps+Plyo trail
+DESCRIPTION:Depth jumps 3×6 · Lateral bounds 3×8\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260714T190000
+DTEND;TZID=Europe/Paris:20260714T202000
+SUMMARY:S8 · Intervalles Z4 côtes — 5×8min
+DESCRIPTION:FC 162-170 · Buttes-Chaumont (côtes 8-10%) ou tapis incliné 8%\\nDescentes entre blocs: courir 80% vitesse naturelle\\n\\n🥤 POST-COURSE: Whey 25g (effort intense)\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260715T061000
+DTEND;TZID=Europe/Paris:20260715T065000
+SUMMARY:S8 · Salle — Épaules+Trapèzes (Build)
+DESCRIPTION:Charges supérieures Base\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260715T190000
+DTEND;TZID=Europe/Paris:20260715T203200
+SUMMARY:S8 · Course Z2 + escaliers ×14 — 15km
+DESCRIPTION:Descentes 80% vitesse naturelle\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260716T061000
+DTEND;TZID=Europe/Paris:20260716T065000
+SUMMARY:S8 · Salle — Fonctionnel trail avancé
+DESCRIPTION:Leg curl excentrique 4×8 · Agilité ladder 3×\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260716T190000
+DTEND;TZID=Europe/Paris:20260716T200800
+SUMMARY:S8 · Footing récup — 11km
+DESCRIPTION:FC < 143\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260717T070000
+DTEND;TZID=Europe/Paris:20260717T072000
+SUMMARY:S8 · Abdos 20min + poids
+DESCRIPTION:Ab wheel 10× · Dragon flag 6× · 3 tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-sam-long
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260718T070000
+DTEND;TZID=Europe/Paris:20260718T110000
+SUMMARY:S8 · Trail — 28km +650m
+DESCRIPTION:Focalisation descente: 600-700m cumulés · 75% vitesse naturelle\\nNutrition 80g/h · Durée ~4h\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s8-dim-enchainement
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260719T080000
+DTEND;TZID=Europe/Paris:20260719T092000
+SUMMARY:S8 · Enchaînement J+1 — 12km
+DESCRIPTION:Jambes lourdes · Premier dos-à-dos du plan\\n\\n🥤 POST: Whey 25g · 💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260720T061000
+DTEND;TZID=Europe/Paris:20260720T065000
+SUMMARY:S9 · Salle — Poitrine+Triceps Build
+DESCRIPTION:Programme Build standard +charge\\n⌚ Si FCR > 51 en début de semaine: garder à 55km\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260721T061000
+DTEND;TZID=Europe/Paris:20260721T065000
+SUMMARY:S9 · Salle — Dos+Biceps+Plyo
+DESCRIPTION:Depth jumps 3×8 · Lateral bounds 3×10\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260721T190000
+DTEND;TZID=Europe/Paris:20260721T202500
+SUMMARY:S9 · Tapis incliné + course — 14km
+DESCRIPTION:30min @ 6-8% · FC 145-160 · Puis 6km course Z2\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260722T061000
+DTEND;TZID=Europe/Paris:20260722T065000
+SUMMARY:S9 · Salle — Épaules+Trapèzes Build
+DESCRIPTION:Programme Build standard\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260722T190000
+DTEND;TZID=Europe/Paris:20260722T203200
+SUMMARY:S9 · Intervalles Buttes-Chaumont — 15km
+DESCRIPTION:8×4min montée · Descentes 80-85% vitesse naturelle\\nFC montées Z4 · descentes Z2/Z3\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260723T061000
+DTEND;TZID=Europe/Paris:20260723T065000
+SUMMARY:S9 · Salle — Fonctionnel+Proprio
+DESCRIPTION:Balance board 3×45s · Agilité ladder\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260723T190000
+DTEND;TZID=Europe/Paris:20260723T202500
+SUMMARY:S9 · Footing Z2 — 14km
+DESCRIPTION:FC 139-152\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260724T070000
+DTEND;TZID=Europe/Paris:20260724T072000
+SUMMARY:S9 · Abdos 20min — 3 tours
+DESCRIPTION:Complet · 3 tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-sam-long
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260725T070000
+DTEND;TZID=Europe/Paris:20260725T112500
+SUMMARY:S9 · Trail — 30km +750m
+DESCRIPTION:700-800m descente cumulée · 80% vitesse naturelle\\nNutrition 80g/h · Durée 4h-4h30\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s9-dim-enchainement
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260726T080000
+DTEND;TZID=Europe/Paris:20260726T093500
+SUMMARY:S9 · Enchaînement — 14km +200m
+DESCRIPTION:J+1 terrain naturel\\n\\n🥤 POST: Whey 25g · 💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260727T061000
+DTEND;TZID=Europe/Paris:20260727T065000
+SUMMARY:😴 S10 · Salle — Volume réduit
+DESCRIPTION:Charges -30%\\n⌚ FCR doit redescendre < 50 cette semaine avant S11\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260728T061000
+DTEND;TZID=Europe/Paris:20260728T065000
+SUMMARY:😴 S10 · Salle — Dos/Biceps léger
+DESCRIPTION:Tirage 3×8 · Curl 3×10 · Box jumps 2×5\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260728T190000
+DTEND;TZID=Europe/Paris:20260728T200200
+SUMMARY:😴 S10 · Footing facile — 10km
+DESCRIPTION:FC < 143\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260729T061000
+DTEND;TZID=Europe/Paris:20260729T065000
+SUMMARY:😴 S10 · Salle — Épaules + Mobilité
+DESCRIPTION:Épaules 3×8 · Mobilité 20min\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260730T061000
+DTEND;TZID=Europe/Paris:20260730T065000
+SUMMARY:😴 S10 · Salle — Mobilité complète
+DESCRIPTION:Foam roller · Étirements · Proprio légère\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260730T190000
+DTEND;TZID=Europe/Paris:20260730T210200
+SUMMARY:😴 S10 · Course Z2 — 20km
+DESCRIPTION:FC 139-152 · Bois de Vincennes ou Boulogne\\n\\n🥤 POST-COURSE: Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260731T070000
+DTEND;TZID=Europe/Paris:20260731T072000
+SUMMARY:😴 S10 · Abdos allégé 20min
+DESCRIPTION:3 tours sans poids\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-sam-trail
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260801T080000
+DTEND;TZID=Europe/Paris:20260801T101000
+SUMMARY:😴 S10 · Trail détendu — 18km
+DESCRIPTION:Allure libre · Bilan: descentes vs début de plan?\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s10-dim-repos
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:😴 S10 · Repos
+DESCRIPTION:\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260803T061000
+DTEND;TZID=Europe/Paris:20260803T065000
+SUMMARY:S11 · Salle — Poitrine+Triceps
+DESCRIPTION:Programme Build standard\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260804T061000
+DTEND;TZID=Europe/Paris:20260804T065000
+SUMMARY:S11 · Salle — Dos+Biceps+Plyo
+DESCRIPTION:Depth jumps 3×8 · Lateral bounds 3×10\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260804T110000
+DTEND;TZID=Europe/Paris:20260804T123500
+SUMMARY:S11 · Course chaleur — 15km (11h-14h)
+DESCRIPTION:Adaptation thermique · FC +5-10 bpm = normal · 1L eau/h\\nNice en septembre sera chaud: entraînement essentiel\\n\\n🥤 POST-COURSE: Whey 25g + électrolytes\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260805T061000
+DTEND;TZID=Europe/Paris:20260805T065000
+SUMMARY:S11 · Salle — Épaules+Trapèzes
+DESCRIPTION:Programme Build standard\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260805T190000
+DTEND;TZID=Europe/Paris:20260805T202500
+SUMMARY:S11 · Tapis incliné + course — 14km
+DESCRIPTION:20min @ 10% · FC 150-165 · Puis 7km Z2\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260806T061000
+DTEND;TZID=Europe/Paris:20260806T065000
+SUMMARY:S11 · Salle — Fonctionnel+Proprio
+DESCRIPTION:Balance board · Agilité ladder\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260806T190000
+DTEND;TZID=Europe/Paris:20260806T200800
+SUMMARY:S11 · Footing récup — 11km
+DESCRIPTION:FC < 143 · Préparer la nuit samedi\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260807T070000
+DTEND;TZID=Europe/Paris:20260807T072000
+SUMMARY:S11 · Abdos 20min — 3 tours
+DESCRIPTION:Complet · 3 tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-sam-nuit
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260808T220000
+DTEND;TZID=Europe/Paris:20260809T011500
+SUMMARY:🌙 S11 · Sortie nocturne — 22km (départ 22h)
+DESCRIPTION:Frontale 1000+ lumens + secours · Batterie externe · Coupe-vent\\nQuais Seine + Bois Vincennes · FC ≤ 158 bpm (nocturne +5-8 vs jour)\\nManger toutes 40min · Arrivée ~1h-2h du matin\\n\\n🥤 POST-RUN au retour: Whey 30g + Créatine 5g\\n💊 ZMB dès l'arrivée
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s11-dim-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260809T100000
+DTEND;TZID=Europe/Paris:20260809T110500
+SUMMARY:S11 · Récup post-nuit — 10km
+DESCRIPTION:FC < 140 · Très facile\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260810T061000
+DTEND;TZID=Europe/Paris:20260810T065000
+SUMMARY:S12 · Salle — Poitrine+Triceps (pic Build)
+DESCRIPTION:Nordic hamstring 4×8 · Charge max Build\\n⌚ FCR ≤ 48 + BB ≥ 80 → 32km+1500m sam | FCR > 50 → 25km\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260811T061000
+DTEND;TZID=Europe/Paris:20260811T065000
+SUMMARY:S12 · Salle — Dos+Biceps+Plyo max
+DESCRIPTION:Depth jumps 4×6 · 5 séries sur tous les exos dos\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260811T190000
+DTEND;TZID=Europe/Paris:20260811T203500
+SUMMARY:S12 · 5×8min Z4 tapis 10% — 16km
+DESCRIPTION:FC 155-168 sur tapis · Puis Z2 extérieur\\n\\n🥤 POST-COURSE: Whey 25g (effort intense)\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260812T061000
+DTEND;TZID=Europe/Paris:20260812T065000
+SUMMARY:S12 · Salle — Épaules+Trapèzes
+DESCRIPTION:Charge + vs semaines précédentes\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260812T190000
+DTEND;TZID=Europe/Paris:20260812T203200
+SUMMARY:S12 · Course escaliers ×20 — 15km
+DESCRIPTION:Descentes 90% vitesse naturelle\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260813T061000
+DTEND;TZID=Europe/Paris:20260813T065000
+SUMMARY:S12 · Salle — Fonctionnel+Proprio avancé
+DESCRIPTION:Leg curl max 4×8 · Balance board + charge\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260813T190000
+DTEND;TZID=Europe/Paris:20260813T200800
+SUMMARY:S12 · Footing récup — 11km
+DESCRIPTION:FC < 143\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260814T070000
+DTEND;TZID=Europe/Paris:20260814T072000
+SUMMARY:S12 · Abdos 20min charge max
+DESCRIPTION:Planche 60s · Dragon flag 8× · Ab wheel 12× · 3 tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-sam-long
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260815T060000
+DTEND;TZID=Europe/Paris:20260815T113000
+SUMMARY:S12 · Longue montagne — 32km +1500m
+DESCRIPTION:Chartreuse / Vercors / Grand Massif · Équipement complet race · Départ 6h\\nDescentes vitesse naturelle · Objectif 1500m descente cumulée\\nNutrition 80-90g/h · Durée 4h30-5h30\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s12-dim-enchainement
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260816T080000
+DTEND;TZID=Europe/Paris:20260816T094800
+SUMMARY:S12 · Enchaînement — 15km +500m
+DESCRIPTION:Jambes lourdes · Descentes sur fatigue = adaptation clé\\n\\n🥤 POST: Whey 25g · 💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260817T061000
+DTEND;TZID=Europe/Paris:20260817T065000
+SUMMARY:😴 S13 · Salle — Volume réduit
+DESCRIPTION:Charges -30%\\n⌚ FCR doit revenir < 49 cette semaine\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260818T061000
+DTEND;TZID=Europe/Paris:20260818T065000
+SUMMARY:😴 S13 · Salle — Dos/Biceps léger
+DESCRIPTION:Tirage 3×8 · Curl 3×10\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260818T190000
+DTEND;TZID=Europe/Paris:20260818T200200
+SUMMARY:😴 S13 · Footing Z1 — 10km
+DESCRIPTION:FC < 143\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260819T061000
+DTEND;TZID=Europe/Paris:20260819T065000
+SUMMARY:😴 S13 · Salle — Épaules + Mobilité
+DESCRIPTION:Épaules 3×8 · Mobilité 20min\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260820T061000
+DTEND;TZID=Europe/Paris:20260820T065000
+SUMMARY:😴 S13 · Salle — Mobilité complète
+DESCRIPTION:Foam roller · Étirements · Proprio légère\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260820T190000
+DTEND;TZID=Europe/Paris:20260820T211500
+SUMMARY:😴 S13 · Course Z2 — 22km
+DESCRIPTION:FC 139-152 · Bois de Boulogne ou Vincennes\\n\\n🥤 POST-COURSE: Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260821T070000
+DTEND;TZID=Europe/Paris:20260821T072000
+SUMMARY:😴 S13 · Abdos allégé 20min
+DESCRIPTION:3 tours sans poids\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-sam-trail
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260822T080000
+DTEND;TZID=Europe/Paris:20260822T104500
+SUMMARY:😴 S13 · Trail plaisir — 22km
+DESCRIPTION:Allure libre · Bilan Build: descentes vs S1 Alpes\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s13-dim-repos
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:😴 S13 · Repos
+DESCRIPTION:\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260824T061000
+DTEND;TZID=Europe/Paris:20260824T065000
+SUMMARY:S14 · Salle — Poitrine+Triceps (maintien)
+DESCRIPTION:Même charge que pic Build — ne plus progresser\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260825T061000
+DTEND;TZID=Europe/Paris:20260825T065000
+SUMMARY:S14 · Salle — Dos+Biceps+Plyo
+DESCRIPTION:Programme Spécifique standard\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260825T190000
+DTEND;TZID=Europe/Paris:20260825T204000
+SUMMARY:S14 · Allure cible course — 16km
+DESCRIPTION:6:00-7:00/km · FC < 155 · Tester gel race\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260826T061000
+DTEND;TZID=Europe/Paris:20260826T065000
+SUMMARY:S14 · Salle — Épaules + Mobilité pré-Alpes
+DESCRIPTION:Épaules 3×8 léger · Foam roller mollets · Mobilité cheville\\n⚠️ DERNIÈRE CRÉATINE avant nuit Alpes (arrêt 48h avant)\\n\\n🥤 AVANT: Collagène 10g + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — DERNIÈRE avant Alpes\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260827T061000
+DTEND;TZID=Europe/Paris:20260827T065000
+SUMMARY:S14 · Salle — Activation pré-Alpes
+DESCRIPTION:Presse cuisses 3×8 léger · Balance 2×30s · ZÉRO charge lourde\\n⚠️ PAS DE CRÉATINE\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260828T070000
+DTEND;TZID=Europe/Paris:20260828T072000
+SUMMARY:S14 · Abdos 20min · PAS de Créatine
+DESCRIPTION:3 tours complets\\n⚠️ PAS DE CRÉATINE\\n\\n🥤 MATIN: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-sam-nuit
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260829T210000
+DTEND;TZID=Europe/Paris:20260830T050000
+SUMMARY:🏔🌙 S14 · ALPES #2 — NUIT COMPLÈTE (départ 21h)
+DESCRIPTION:30km +1500m · Parcours balisé connu de jour\\nFrontale 1500+ lumens + secours · Veste imperméable · Bâtons · Sac race complet\\nObjectifs: gestion nuit montagne · descentes nocturnes -20% vs jour\\nCoup de mou 1h-3h du matin = NORMAL → continuer\\nManger toutes 40min · Cola/café à 1h · Arrivée 3h-5h du matin\\n\\n🍌 PENDANT: gels + électrolytes · PAS de Whey ni Créatine\\n☕ Cola nocturne · Café si coup de mou
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s14-dim-enchainement
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260830T100000
+DTEND;TZID=Europe/Paris:20260830T121500
+SUMMARY:🏔 S14 · Alpes #2 J+1 — 15km +700m
+DESCRIPTION:Jambes ET tête épuisées → simule km 80-100 du 100M\\nJuste avancer — allure totalement libre\\n\\n🥤 POST-ARRIVÉE (dans les 30min): Whey 30g + Créatine 5g — REPRENDRE IMMÉDIATEMENT\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260831T061000
+DTEND;TZID=Europe/Paris:20260831T065000
+SUMMARY:😴 S15 · Salle — Volume minimal post-Alpes
+DESCRIPTION:Charges -40% · ZÉRO plyo\\n⌚ Si FCR ≥ 54 → mobilité 40min uniquement\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260901T061000
+DTEND;TZID=Europe/Paris:20260901T065000
+SUMMARY:😴 S15 · Salle — Dos/Biceps très léger
+DESCRIPTION:Tirage 2×8 · Curl 2×10 · ZÉRO plyo\\n\\n🥤 AVANT SALLE (réveil): Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g + Créatine 5g — charges allégées cette semaine\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260901T190000
+DTEND;TZID=Europe/Paris:20260901T200200
+SUMMARY:😴 S15 · Footing Z1 — 10km
+DESCRIPTION:FC < 143 · Si trop lourd: marche 45min\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260902T061000
+DTEND;TZID=Europe/Paris:20260902T065000
+SUMMARY:😴 S15 · Salle — Épaules + Mobilité
+DESCRIPTION:Foam roller full corps prioritaire\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260903T061000
+DTEND;TZID=Europe/Paris:20260903T065000
+SUMMARY:😴 S15 · Salle — Mobilité complète
+DESCRIPTION:Foam roller · Étirements full corps · Proprio légère\\n\\n🥤 AVANT: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260903T190000
+DTEND;TZID=Europe/Paris:20260903T202000
+SUMMARY:😴 S15 · Course légère — 13km
+DESCRIPTION:FC 139-152 · Observer récupération\\n\\n🥤 POST-COURSE: Whey 25g + Créatine 5g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260904T070000
+DTEND;TZID=Europe/Paris:20260904T072000
+SUMMARY:😴 S15 · Abdos modéré 20min
+DESCRIPTION:3 tours sans poids\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-sam-trail
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260905T080000
+DTEND;TZID=Europe/Paris:20260905T104500
+SUMMARY:😴 S15 · Trail plaisir — 22km
+DESCRIPTION:Allure libre · Fontainebleau ou Chevreuse\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s15-dim-repos
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:😴 S15 · Repos complet
+DESCRIPTION:\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260907T061000
+DTEND;TZID=Europe/Paris:20260907T065000
+SUMMARY:S16 · Salle — Poitrine+Triceps (Spécifique)
+DESCRIPTION:Même charge Spécifique · Nordic hamstring 3×8\\n⌚ FCR ≤ 49 + BB ≥ 82 → 36km sam validé | FCR > 50 → 60km total\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260908T061000
+DTEND;TZID=Europe/Paris:20260908T065000
+SUMMARY:S16 · Salle — Dos+Biceps+Plyo
+DESCRIPTION:Depth jumps 3×6 · Lateral bounds 3×8\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260908T190000
+DTEND;TZID=Europe/Paris:20260908T204500
+SUMMARY:S16 · Allure cible course — 17km
+DESCRIPTION:6:00-7:00/km · FC < 155 · Test nutrition race complet\\n\\n🥤 POST-COURSE: Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260909T061000
+DTEND;TZID=Europe/Paris:20260909T065000
+SUMMARY:S16 · Salle — Épaules+Trapèzes
+DESCRIPTION:Programme Spécifique standard\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260909T190000
+DTEND;TZID=Europe/Paris:20260909T202500
+SUMMARY:S16 · Course Z2 + tapis 25min — 14km
+DESCRIPTION:Tapis @ 12% · FC 155-168\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260910T061000
+DTEND;TZID=Europe/Paris:20260910T065000
+SUMMARY:S16 · Salle — Fonctionnel+Proprio
+DESCRIPTION:Programme Spécifique standard\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260910T190000
+DTEND;TZID=Europe/Paris:20260910T200800
+SUMMARY:S16 · Footing récup — 11km
+DESCRIPTION:FC < 143\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260911T070000
+DTEND;TZID=Europe/Paris:20260911T072000
+SUMMARY:S16 · Abdos 20min charge max
+DESCRIPTION:Planche 60s · Dragon flag 8× · Ab wheel 12× · 3 tours\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-sam-long
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260912T053000
+DTEND;TZID=Europe/Paris:20260912T120000
+SUMMARY:S16 · LONGUE PIC — 36km +1700m
+DESCRIPTION:Équipement identique race · Départ 5h30\\nMontées: marche nordique 100% · Descentes: vitesse naturelle COMPLÈTE\\n80-90g glucides/h · Durée 5h30-6h30\\n\\n🥤 AVANT: Collagène 10g au réveil + eau tiède + citron\\n🥤 POST-COURSE (dans les 30min): Whey 30g + Créatine 5g\\n💊 SOIR: ZMB 2-3 caps avant 22h30
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s16-dim-enchainement
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260913T080000
+DTEND;TZID=Europe/Paris:20260913T095500
+SUMMARY:S16 · Enchaînement — 16km +800m
+DESCRIPTION:Jambes très lourdes · Descentes sur fatigue = adaptation clé ultime\\n\\n🥤 POST: Whey 25g · 💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260914T061000
+DTEND;TZID=Europe/Paris:20260914T065000
+SUMMARY:S17 · Salle — DERNIÈRE Poitrine/Triceps forte
+DESCRIPTION:Dernière séance force heavy avant affûtage\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260915T061000
+DTEND;TZID=Europe/Paris:20260915T065000
+SUMMARY:S17 · Salle — DERNIÈRE Dos/Biceps/Plyo forte
+DESCRIPTION:Depth jumps 3×8 · Dernière séance haute intensité\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260915T190000
+DTEND;TZID=Europe/Paris:20260915T204500
+SUMMARY:S17 · TEST FINAL allure + nutrition — 17km
+DESCRIPTION:3×10min allure cible (6:00-7:00/km · FC < 158)\\nNutrition IDENTIQUE course — dernier test complet\\n\\n🥤 POST-COURSE: Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260916T061000
+DTEND;TZID=Europe/Paris:20260916T065000
+SUMMARY:S17 · Salle — DERNIÈRE Épaules forte
+DESCRIPTION:Dernière séance haute intensité épaules\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260916T190000
+DTEND;TZID=Europe/Paris:20260916T202000
+SUMMARY:S17 · Course Z2 + tapis — 13km
+DESCRIPTION:20min tapis @ 12% · Dernier entraînement D+\\n\\n🥤 POST-COURSE (soir): Whey 25g si sortie >60min ET >3h depuis le dernier shaker\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260917T061000
+DTEND;TZID=Europe/Paris:20260917T065000
+SUMMARY:S17 · Salle — DERNIÈRE Fonctionnelle forte
+DESCRIPTION:Dernière force heavy · Presse · Leg curl · Hip thrust · Mollets\\n\\n🥤 AVANT SALLE (réveil ~5h50): Collagène 10g + eau tiède + jus citron\\n🥤 POST-SALLE (6h50): Whey 25g + Créatine 5g dans le même shaker\\n🥤 POST-COURSE (soir\, si >3h depuis salle): Whey 25g\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260917T190000
+DTEND;TZID=Europe/Paris:20260917T200800
+SUMMARY:S17 · Footing récup — 11km
+DESCRIPTION:FC < 143 · Dernier footing avant affûtage\\n\\n💊 SOIR: ZMB 2-3 capsules 30min avant coucher (max 22h30)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260918T070000
+DTEND;TZID=Europe/Paris:20260918T072000
+SUMMARY:S17 · DERNIÈRE Abdos forte
+DESCRIPTION:3 tours poids max · Dernière avant affûtage\\n\\n🥤 MATIN: Collagène 10g + eau tiède + citron\\n💊 MIDI: Créatine 5g dans un verre d'eau (maintien saturation)\\n💊 SOIR: ZMB 2-3 capsules
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-sam-finale
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260919T050000
+DTEND;TZID=Europe/Paris:20260919T120000
+SUMMARY:S17 · SORTIE FINALE — 38km +1800m
+DESCRIPTION:Départ 5h · Équipement identique race\\nMontées: marche 100% · Descentes: vitesse naturelle complète\\n80-90g glucides/h · Durée 6h-7h\\nAprès cette sortie: la fitness est faite.\\n⚠️ STOP CRÉATINE après cette sortie\\n\\n🥤 AVANT: Collagène 10g + eau tiède + citron\\n🥤 POST (30min): Whey 30g + Créatine 5g — DERNIÈRE\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s17-dim-enchainement
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260920T080000
+DTEND;TZID=Europe/Paris:20260920T094000
+SUMMARY:S17 · DERNIER enchaînement — 14km +500m
+DESCRIPTION:Dernier effort intense du plan · Juste finir.\\n\\n🥤 POST: Whey 25g · 💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260921T061000
+DTEND;TZID=Europe/Paris:20260921T065000
+SUMMARY:📉 S18 · Salle — Poitrine/Triceps affûtage (-40%)
+DESCRIPTION:⚠️ ZÉRO Nordic hamstring lourd · ZÉRO stepdown lourd\\n⚠️ STOP CRÉATINE cette semaine\\nPec deck 3×8 @ 75% · Gainage 2×40s\\n\\n🥤 AVANT SALLE: Collagène 10g + eau tiède + citron\\n🥤 POST-SALLE: Whey 25g uniquement (PAS de Créatine)\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-mar-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260922T061000
+DTEND;TZID=Europe/Paris:20260922T065000
+SUMMARY:📉 S18 · Salle — Dos/Biceps affûtage
+DESCRIPTION:Tirage 3×6 · Box jumps doux 2×5 (activation) · PAS de Créatine\\n\\n🥤 AVANT: Collagène 10g + citron\\n🥤 POST: Whey 25g uniquement\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260922T190000
+DTEND;TZID=Europe/Paris:20260922T202000
+SUMMARY:📉 S18 · Course 13km avec 2×5min tempo
+DESCRIPTION:Maintien neuromusculaire · Ne pas aller en Z4\\n\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-mer-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260923T061000
+DTEND;TZID=Europe/Paris:20260923T065000
+SUMMARY:📉 S18 · Salle — Épaules affûtage
+DESCRIPTION:Épaules 3×6 léger · Mobilité 20min\\n\\n🥤 AVANT: Collagène 10g + citron\\n🥤 POST: Whey 25g\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-jeu-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260924T061000
+DTEND;TZID=Europe/Paris:20260924T065000
+SUMMARY:📉 S18 · Salle — Mobilité + Activation
+DESCRIPTION:PLUS de renfo lourd à partir d'ici · Foam roller · Activation fessiers\\n\\n🥤 AVANT: Collagène 10g + citron\\n🥤 POST: Whey 25g\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-jeu-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260924T190000
+DTEND;TZID=Europe/Paris:20260924T202800
+SUMMARY:📉 S18 · Course légère — 14km Z2
+DESCRIPTION:Jambes lourdes = normal en affûtage — NE PAS PANIQUER\\n\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-ven-abs
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260925T070000
+DTEND;TZID=Europe/Paris:20260925T071500
+SUMMARY:📉 S18 · Abdos LÉGERS 15min
+DESCRIPTION:2 tours · Planche 50s · Crunch 15× · Dead bug 10× · Pas de poids\\n\\n🥤 MATIN: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-sam-trail
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260926T080000
+DTEND;TZID=Europe/Paris:20260926T101000
+SUMMARY:📉 S18 · Trail 18km +450m — affûtage actif
+DESCRIPTION:Allure confort · 1 gel · Garder la proprioception active\\n\\n🥤 POST: Whey 25g\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s18-dim-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260927T090000
+DTEND;TZID=Europe/Paris:20260927T094000
+SUMMARY:📉 S18 · Footing 6km + mobilité
+DESCRIPTION:Arrêt total renfo lourd\\n\\n🥤 MATIN: Collagène 10g + citron\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s19-lun-gym
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260928T061000
+DTEND;TZID=Europe/Paris:20260928T065000
+SUMMARY:🏁 S19 · Salle — Activation légère + check matériel
+DESCRIPTION:Pec deck 2×10 · Tirage 2×8 · Gainage 2×40s · Mobilité 15min\\nAucun exercice à l'échec\\n\\nCHECK MATÉRIEL:\\n☑ Frontale 1500+ lumens (batterie neuve)\\n☑ Frontale de secours\\n☑ Batterie externe\\n☑ Bâtons\\n☑ Veste imperméable\\n☑ Sac race\\n☑ Nutrition (gels testés)\\n☑ Chaussures trail (rodées)\\n\\n🥤 AVANT: Collagène 10g + citron\\n🥤 POST: Whey 25g uniquement\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s19-mar-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260929T080000
+DTEND;TZID=Europe/Paris:20260929T085000
+SUMMARY:🏁 S19 · Footing activation — 8km
+DESCRIPTION:FC < 148 · Se sentir léger et agréable\\n\\n🥤 MATIN: Collagène 10g\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s19-mer-run
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20260930T080000
+DTEND;TZID=Europe/Paris:20260930T083800
+SUMMARY:🏁 S19 · Activation 6km + foulées
+DESCRIPTION:4×80m foulées progressives (pas de sprint)\\nJambes réactives et confiantes\\n\\n🥤 MATIN: Collagène 10g\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s19-jeu-nice
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:🚗 S19 · Départ pour Nice
+DESCRIPTION:36h+ avant départ · Dossard · Repas glucides · Coucher tôt\\n\\n🥤 MATIN: Collagène 10g\\n💊 SOIR: ZMB
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s19-ven-j1
+DTSTAMP:20260602T143144Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:🏁 S19 · J-1 — Repos total
+DESCRIPTION:Repas riz/pâtes · Préparer le sac · Coucher 21h\\n\\n🥤 MATIN: Collagène 10g\\n💊 SOIR: DERNIER ZMB (stop pendant la course)
+END:VEVENT
+BEGIN:VEVENT
+UID:antoine-utmb-2026-s19-sam-utmb
+DTSTAMP:20260602T143144Z
+DTSTART;TZID=Europe/Paris:20261003T200000
+DTEND;TZID=Europe/Paris:20261005T040000
+SUMMARY:🏁 UTMB NICE 100M — DÉPART AURON
+DESCRIPTION:159km · 8500m D+ · Objectif 32h\\nDépart Auron → Arrivée Promenade des Anglais\\n\\n🔴 FC ≤ 155 bpm les 6 premières heures\\n🟡 Marcher 100% des montées >8% — sans exception\\n🍌 80g glucides/heure dès H1 même sans faim\\n🌙 Moit (km 0-60): manger plus · cola à 2h\\n🔵 Descentes: 175+ spm · foulée courte · regard loin\\n🏁 La course commence au km 100\\n\\n19 semaines de travail. Faire confiance.\\nBONNE COURSE ANTOINE ! 🔥\\n\\n🥤 POST-ARRIVÉE (30min): Whey 30g + Créatine 5g — REPRENDRE IMMÉDIATEMENT
+END:VEVENT
+END:VCALENDAR
