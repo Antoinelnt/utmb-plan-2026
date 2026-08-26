@@ -1,11 +1,11 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Antoine UTMB 2026 v8//Course 25 sept//FR
+PRODID:-//Antoine UTMB 2026 v9//Gestion periostite//Course 25 sept//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:🏔 UTMB Nice 2026 — Antoine
+X-WR-CALNAME:🏔 UTMB Nice 2026 — Antoine (v9 périostite)
 X-WR-TIMEZONE:Europe/Paris
-X-WR-CALDESC:Plan UTMB · course VENDREDI 25 SEPT · séances à venir + paramètres Garmin
+X-WR-CALDESC:Plan v9 gestion périostite · course VEN 25 SEPT · S14→S18 · dates réelles + paramètres Garmin
 BEGIN:VTIMEZONE
 TZID:Europe/Paris
 BEGIN:DAYLIGHT
@@ -24,468 +24,359 @@ TZNAME:CET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-lun-repos
-DTSTAMP:20260803T183735Z
-DTSTART;VALUE=DATE:20260803
-DTEND;VALUE=DATE:20260804
-SUMMARY:😴 S11 · REPOS VRAI (récup manquante S10)
-DESCRIPTION:Aucune séance. Mobilité + étirements le soir OK.\n🥤 AVA
- NT: Collagène 10g+citron\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s14-20260824-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:🟢 S14 · Repos + glace tibia
+DESCRIPTION:Protocole kiné\n\n🥤 MATIN: Collagène 10g + citron\n💊 MI
+ DI: Créatine 5g eau\n💊 SOIR: ZMB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-mar-gym
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260804T061000
-DTEND;TZID=Europe/Paris:20260804T065000
-SUMMARY:💪 S11 · Salle — Dos+Biceps+Plyo
-DESCRIPTION:Depth jumps 3×8\n🥤 AVANT(~5h50): Collagène 10g+citron\n
- 🥤 POST-SALLE: Whey 25g+Créatine 5g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s14-20260825-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:🟢 S14 · Salle — haut du corps + core
+DESCRIPTION:ZÉRO impact jambes · pas de plyo\n\n🥤 AVANT(~5h50): Collag
+ ène 10g + eau tiède + citron\n🥤 POST-SALLE: Whey 25g + Créatine 5g\n
+ 💊 SOIR: ZMB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-mar-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260804T190000
-DTEND;TZID=Europe/Paris:20260804T202000
-SUMMARY:🔴 S11 · Course chaleur — 12km
-DESCRIPTION:PRIORITAIRE · tôt matin ou soir\n⌚ GARMIN: Course\, écra
- n FC. Cible 139-153. Alerte >155. Mode fantôme.\n💧 1L eau/h + élect
- rolytes
+UID:antoine-utmb-2026-v9-s14-20260825-1
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:🔴 S14 · 🚴 Vélo Z2 — 1h30 anneau
+DESCRIPTION:FC<150 · peut inclure intensité (sans impact tibia)\n\n🚴 Z
+ 2 · FC < 145 · Bois de Boulogne\n🥤 POST: Whey 25g si >60min\n💊 SOI
+ R: ZMB\n\n🩹 Périostite : terrain souple only · glace 15min après · 
+ douleur lendemain matin = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-mar-velo
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260804T203000
-DTEND;TZID=Europe/Paris:20260804T220000
-SUMMARY:🟢 S11 · Vélo Z2 soir — 1h anneau
-DESCRIPTION:Si jambes OK\n⌚ GARMIN (Vélo+capteur): Anneau BdB 1h. FC<1
- 45 / puissance<150W. Cadence 80-90 rpm.\n\n🥤 POST si >60min: Whey 25g
- \n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s14-20260826-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:🟢 S14 · Course souple — 8km (÷2)
+DESCRIPTION:Terrain SOUPLE (forêt/chemin) · FC<150 · Zéro D+\n⚠️ Do
+ uleur lendemain = boussole\n\n🥤 AVANT: Collagène 10g + citron\n🥤 PO
+ ST si >60min: Whey 25g\n💊 SOIR: ZMB\n🩹 Glace tibia après\n\n🩹 P
+ ériostite : terrain souple only · glace 15min après · douleur lendemai
+ n matin = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-mer-gym
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260805T061000
-DTEND;TZID=Europe/Paris:20260805T065000
-SUMMARY:💪 S11 · Salle — Épaules+Trapèzes
-DESCRIPTION:\n🥤 AVANT(~5h50): Collagène 10g+citron\n🥤 POST-SALLE: 
- Whey 25g+Créatine 5g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s14-20260827-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:🟢 S14 · 🚴 Vélo Z2 — 1h anneau
+DESCRIPTION:FC<145 · récup active\n\n🚴 Z2 · FC < 145 · Bois de Boulo
+ gne\n🥤 POST: Whey 25g si >60min\n💊 SOIR: ZMB\n\n🩹 Périostite : t
+ errain souple only · glace 15min après · douleur lendemain matin = bous
+ sole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-mer-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260805T190000
-DTEND;TZID=Europe/Paris:20260805T203000
-SUMMARY:🟢 S11 · Tapis incliné + course — 15km
-DESCRIPTION:20min @ 10% FC150-165 · puis Z2\n⌚ GARMIN: Course\, écran
-  FC. Cible 139-153. Alerte >155. Mode fantôme.
+UID:antoine-utmb-2026-v9-s14-20260828-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:🟢 S14 · 🧘 MOBILITÉ + protocole kiné
+DESCRIPTION:🧘 MOBILITÉ 6h10 (40min)\nFoam roller 15min: quadriceps·mol
+ lets·IT band·psoas\nMobilité active 15min: hip circles·90/90 hanche·d
+ orsiflexion cheville·rotation thoracique\nÉtirements 10min: psoas·ischi
+ o·mollets·piriforme\n\n🥤 AVANT: Collagène 10g + citron\n💊 SOIR: Z
+ MB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-jeu-gym
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260806T061000
-DTEND;TZID=Europe/Paris:20260806T065000
-SUMMARY:💪 S11 · Salle — Fonctionnel+Proprio
-DESCRIPTION:\n🥤 AVANT(~5h50): Collagène 10g+citron\n🥤 POST-SALLE: 
- Whey 25g+Créatine 5g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s14-20260829-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:🔴 S14 · 🚴 Vélo long montagne/vallonné — 3-4h
+DESCRIPTION:REMPLACE Alpes #2 · maintien endurance sans impact · Z2 · nu
+ trition ultra à tester\n\n🥤 AVANT: Collagène 10g + citron\n🥤 POST(
+ 30min): Whey 30g + Créatine 5g\n💊 SOIR: ZMB\n\n🩹 Périostite : terr
+ ain souple only · glace 15min après · douleur lendemain matin = boussol
+ e · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-jeu-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260806T190000
-DTEND;TZID=Europe/Paris:20260806T200800
-SUMMARY:🟢 S11 · Footing récup — 11km
-DESCRIPTION:FC<143 · préparer la nuit\n⌚ GARMIN: FC<140 STRICT. Récu
- p active. Mode fantôme.
+UID:antoine-utmb-2026-v9-s14-20260830-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:🟢 S14 · Course souple — 10km (÷2)
+DESCRIPTION:Si aucune douleur · terrain souple · FC<150\n\n🥤 AVANT: Co
+ llagène 10g + citron\n🥤 POST si >60min: Whey 25g\n💊 SOIR: ZMB\n🩹
+  Glace après\n\n🩹 Périostite : terrain souple only · glace 15min apr
+ ès · douleur lendemain matin = boussole · course ÷2 tant que non réso
+ rbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-ven-mob
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260807T061000
-DTEND;TZID=Europe/Paris:20260807T065000
-SUMMARY:🧘 S11 · MOBILITÉ COMPLÈTE
-DESCRIPTION:🧘 MOBILITÉ 40min:\nFoam roller 15min: quadriceps 4min·mo
- llets 3min·IT band 2min·psoas 2min\nMobilité 15min: hip circles·90/9
- 0 hanche·dorsiflexion cheville·rotation thoracique\nÉtirements 10min:
-  psoas·ischio·mollets·piriforme (45-60s)\n\n🥤 AVANT: Collagène 10
- g+citron\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s15-20260901-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:🟢 S15 · Salle — haut du corps + core
+DESCRIPTION:🥤 AVANT(~5h50): Collagène 10g + eau tiède + citron\n🥤 P
+ OST-SALLE: Whey 25g + Créatine 5g\n💊 SOIR: ZMB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-sam-nuit
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260808T220000
-DTEND;TZID=Europe/Paris:20260809T011500
-SUMMARY:🔴 S11 · Sortie nocturne — 24km (22h)
-DESCRIPTION:PRIORITAIRE\n⌚ GARMIN (mode nuit): FC≤158 (nocturne +5-8)
- . Manger /40min. Frontale 1000+ lumens + secours + batterie.\n\n🥤 Whe
- y 30g retour · ZMB
+UID:antoine-utmb-2026-v9-s15-20260901-1
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:🔴 S15 · 🚴 Vélo Z2-Z3 — 1h30
+DESCRIPTION:Intensité OK sur vélo · FC<155\n\n🚴 Z2 · FC < 145 · Boi
+ s de Boulogne\n🥤 POST: Whey 25g si >60min\n💊 SOIR: ZMB\n\n🩹 Péri
+ ostite : terrain souple only · glace 15min après · douleur lendemain ma
+ tin = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s11-dim-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260809T100000
-DTEND;TZID=Europe/Paris:20260809T110500
-SUMMARY:🟢 S11 · Récup post-nuit — 10km
-DESCRIPTION:FC<140\n⌚ GARMIN: FC<140 STRICT. Récup active. Mode fantô
- me.
+UID:antoine-utmb-2026-v9-s15-20260902-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:🟢 S15 · Course souple — 10km (÷2)
+DESCRIPTION:terrain souple · FC<150\n\n🥤 AVANT: Collagène 10g + citron
+ \n🥤 POST si >60min: Whey 25g\n💊 SOIR: ZMB\n🩹 Glace\n\n🩹 Pério
+ stite : terrain souple only · glace 15min après · douleur lendemain mat
+ in = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s12-mar-gym
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260811T061000
-DTEND;TZID=Europe/Paris:20260811T065000
-SUMMARY:💪 S12 · Salle — Dos+Biceps+Plyo max
-DESCRIPTION:\n🥤 AVANT(~5h50): Collagène 10g+citron\n🥤 POST-SALLE: 
- Whey 25g+Créatine 5g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s15-20260903-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:🟢 S15 · 🚴 Vélo Z2 — 1h
+DESCRIPTION:récup active\n\n🚴 Z2 · FC < 145 · Bois de Boulogne\n🥤 
+ POST: Whey 25g si >60min\n💊 SOIR: ZMB\n\n🩹 Périostite : terrain sou
+ ple only · glace 15min après · douleur lendemain matin = boussole · co
+ urse ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s12-mar-z4
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260811T190000
-DTEND;TZID=Europe/Paris:20260811T204000
-SUMMARY:🔴 S12 · 5×8min Z4 tapis 10% — 17km
-DESCRIPTION:PRIORITAIRE\n⌚ GARMIN (activité Tapis):\n1. Échauffement 
- 12min\n2. Répéter ×5: Bloc 8min tapis 10% FC155-170 + Récup 3min pla
- t\n3. Retour calme 10min\n\n🥤 AVANT: Collagène 10g+citron\n🥤 POST
-  si >60min: Whey 25g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s15-20260904-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:🟢 S15 · 🧘 MOBILITÉ + kiné
+DESCRIPTION:🧘 MOBILITÉ 6h10 (40min)\nFoam roller 15min: quadriceps·mol
+ lets·IT band·psoas\nMobilité active 15min: hip circles·90/90 hanche·d
+ orsiflexion cheville·rotation thoracique\nÉtirements 10min: psoas·ischi
+ o·mollets·piriforme\n\n🥤 AVANT: Collagène 10g + citron\n💊 SOIR: Z
+ MB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s12-jeu-commute
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260813T180000
-DTEND;TZID=Europe/Paris:20260813T210000
-SUMMARY:🟢 S12 · Run-commute — 29km +252m
-DESCRIPTION:Si VFC≥60ms\n⌚ GARMIN (Course+carte): Challenger→Home 2
- 9km.\nkm0-8 FC<145 · km8-15 Meudon FC Z2-Z3 (+6%) · km21-23 descente t
- echnique Seine (5 règles) · km23-29 FC<145\n\n🥤 AVANT: Collagène 1
- 0g+citron\n🥤 POST(30min): Whey 30g+Créatine 5g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s15-20260905-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:🔴 S15 · Course souple — 12km (÷2)
+DESCRIPTION:Si douleur régresse · terrain souple · un peu de D+ doux SI 
+ indolore\n\n🥤 AVANT: Collagène 10g + citron\n🥤 POST(30min): Whey 30
+ g + Créatine 5g\n💊 SOIR: ZMB\n🩹 Glace\n\n🩹 Périostite : terrain
+  souple only · glace 15min après · douleur lendemain matin = boussole 
+ · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s12-ven-mob
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260814T061000
-DTEND;TZID=Europe/Paris:20260814T065000
-SUMMARY:🧘 S12 · MOBILITÉ COMPLÈTE
-DESCRIPTION:🧘 MOBILITÉ 40min:\nFoam roller 15min: quadriceps 4min·mo
- llets 3min·IT band 2min·psoas 2min\nMobilité 15min: hip circles·90/9
- 0 hanche·dorsiflexion cheville·rotation thoracique\nÉtirements 10min:
-  psoas·ischio·mollets·piriforme (45-60s)\n\n🥤 AVANT: Collagène 10
- g+citron\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s15-20260905-1
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:🟢 S15 · 🚴 Vélo complément — 1h
+DESCRIPTION:Compense le volume course réduit\n\n🚴 Z2 · FC < 145 · Boi
+ s de Boulogne\n🥤 POST: Whey 25g si >60min\n💊 SOIR: ZMB\n\n🩹 Péri
+ ostite : terrain souple only · glace 15min après · douleur lendemain ma
+ tin = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s12-sam-mont
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260815T060000
-DTEND;TZID=Europe/Paris:20260815T120000
-SUMMARY:🔴 S12 · Longue montagne — 35km +1600m
-DESCRIPTION:PRIORITAIRE · Chartreuse/Vercors · départ 6h · équipemen
- t race\n⌚ GARMIN (Course\, écran FC): FC 139-155. Montées: marche si
-  >8%. Descentes 175+ spm. Alerte FC 158. 80g/h.\n80-90g/h · ~5h30-6h
+UID:antoine-utmb-2026-v9-s16-20260908-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:🟢 S16 · Salle — haut du corps
+DESCRIPTION:🥤 AVANT(~5h50): Collagène 10g + eau tiède + citron\n🥤 P
+ OST-SALLE: Whey 25g + Créatine 5g\n💊 SOIR: ZMB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s12-dim-ench
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260816T080000
-DTEND;TZID=Europe/Paris:20260816T094800
-SUMMARY:🟢 S12 · Enchaînement — 16km +600m
-DESCRIPTION:descentes sur fatigue\n⌚ GARMIN: Course\, écran FC. Cible 
- 139-153. Alerte >155. Mode fantôme.
+UID:antoine-utmb-2026-v9-s16-20260908-1
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:🔴 S16 · Course allure — 12km
+DESCRIPTION:Test allure course si indolore · FC<155 · nutrition race\n\n
+ 🥤 AVANT: Collagène 10g + citron\n🥤 POST si >60min: Whey 25g\n💊 S
+ OIR: ZMB\n\n🩹 Périostite : terrain souple only · glace 15min après 
+ · douleur lendemain matin = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s13-mar-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260818T120000
-DTEND;TZID=Europe/Paris:20260818T130800
-SUMMARY:🟢 S13 · Footing — 11km
-DESCRIPTION:FC<143\n⌚ GARMIN: Course\, écran FC. Cible 139-153. Alerte
-  >155. Mode fantôme.
+UID:antoine-utmb-2026-v9-s16-20260909-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:🟢 S16 · 🚴 Vélo Z2-Z3 — 1h30
+DESCRIPTION:🚴 Z2 · FC < 145 · Bois de Boulogne\n🥤 POST: Whey 25g si
+  >60min\n💊 SOIR: ZMB\n\n🩹 Périostite : terrain souple only · glace
+  15min après · douleur lendemain matin = boussole · course ÷2 tant que
+  non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s13-jeu-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260820T190000
-DTEND;TZID=Europe/Paris:20260820T210200
-SUMMARY:🔴 S13 · Course Z2 — 20km
-DESCRIPTION:récup active\n⌚ GARMIN: Course\, écran FC. Cible 139-153.
-  Alerte >155. Mode fantôme.\n\n🥤 AVANT: Collagène 10g+citron\n🥤 
- POST(30min): Whey 30g+Créatine 5g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s16-20260910-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:🟢 S16 · Course souple — 10km
+DESCRIPTION:FC<150\n\n🥤 AVANT: Collagène 10g + citron\n🥤 POST si >60
+ min: Whey 25g\n💊 SOIR: ZMB\n\n🩹 Périostite : terrain souple only ·
+  glace 15min après · douleur lendemain matin = boussole · course ÷2 ta
+ nt que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s13-ven-mob
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260821T061000
-DTEND;TZID=Europe/Paris:20260821T065000
-SUMMARY:🧘 S13 · MOBILITÉ COMPLÈTE
-DESCRIPTION:🧘 MOBILITÉ 40min:\nFoam roller 15min: quadriceps 4min·mo
- llets 3min·IT band 2min·psoas 2min\nMobilité 15min: hip circles·90/9
- 0 hanche·dorsiflexion cheville·rotation thoracique\nÉtirements 10min:
-  psoas·ischio·mollets·piriforme (45-60s)\n\n🥤 AVANT: Collagène 10
- g+citron\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s16-20260911-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:🟢 S16 · 🧘 MOBILITÉ + kiné
+DESCRIPTION:🧘 MOBILITÉ 6h10 (40min)\nFoam roller 15min: quadriceps·mol
+ lets·IT band·psoas\nMobilité active 15min: hip circles·90/90 hanche·d
+ orsiflexion cheville·rotation thoracique\nÉtirements 10min: psoas·ischi
+ o·mollets·piriforme\n\n🥤 AVANT: Collagène 10g + citron\n💊 SOIR: Z
+ MB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s13-sam-trail
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260822T080000
-DTEND;TZID=Europe/Paris:20260822T104500
-SUMMARY:🟢 S13 · Trail plaisir — 22km
-DESCRIPTION:allure libre\n⌚ GARMIN (Course\, écran FC): FC 139-155. Mo
- ntées: marche si >8%. Descentes 175+ spm. Alerte FC 158. 80g/h.
+UID:antoine-utmb-2026-v9-s16-20260912-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:🔴 S16 · Sortie longue ADAPTÉE — 25-30km
+DESCRIPTION:SI périostite résorbée : terrain souple\, D+ modéré\, équ
+ ipement race.\nSINON : 15km course + 2h vélo.\n⚠️ STOP Créatine apr
+ ès\n\nCollagène · POST: Whey 30g + Créatine 5g (DERNIÈRE)\n\n🩹 Pé
+ riostite : terrain souple only · glace 15min après · douleur lendemain 
+ matin = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s14-mar-allure
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260825T190000
-DTEND;TZID=Europe/Paris:20260825T204500
-SUMMARY:🔴 S14 · Allure cible course — 17km
-DESCRIPTION:PRIORITAIRE\n⌚ GARMIN: Échauffement 10min → allure cours
- e 6:00-7:00/km FC<155 → calme 10min. Tester nutrition course.\n\n🥤 
- AVANT: Collagène 10g+citron\n🥤 POST si >60min: Whey 25g\n💊 SOIR: 
- ZMB
+UID:antoine-utmb-2026-v9-s16-20260913-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:🟢 S16 · 🚴 Vélo récup — 1h
+DESCRIPTION:🥤 MATIN: Collagène 10g + citron\n💊 MIDI: Créatine 5g ea
+ u\n💊 SOIR: ZMB\n\n🩹 Périostite : terrain souple only · glace 15min
+  après · douleur lendemain matin = boussole · course ÷2 tant que non r
+ ésorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s14-mer-gym
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260826T061000
-DTEND;TZID=Europe/Paris:20260826T065000
-SUMMARY:💪 S14 · Salle + Mobilité
-DESCRIPTION:⚠️ DERNIÈRE Créatine\n🥤 Collagène · ⚠️ DERNIÈ
- RE Créatine · ZMB
+UID:antoine-utmb-2026-v9-s17-20260914-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:🟢 S17 · Salle affûtage haut du corps
+DESCRIPTION:PAS Créatine
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s14-ven-mob
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260828T061000
-DTEND;TZID=Europe/Paris:20260828T065000
-SUMMARY:🧘 S14 · MOBILITÉ pré-Alpes
-DESCRIPTION:🧘 MOBILITÉ 40min:\nFoam roller 15min: quadriceps 4min·mo
- llets 3min·IT band 2min·psoas 2min\nMobilité 15min: hip circles·90/9
- 0 hanche·dorsiflexion cheville·rotation thoracique\nÉtirements 10min:
-  psoas·ischio·mollets·piriforme (45-60s)\n\n🥤 AVANT: Collagène 10
- g+citron\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s17-20260915-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:🔴 S17 · Course 10km avec 2×5min tempo
+DESCRIPTION:maintien neuro · FC<162 · terrain souple\n\n🩹 Périostite 
+ : terrain souple only · glace 15min après · douleur lendemain matin = b
+ oussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s14-sam-nuit
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260829T210000
-DTEND;TZID=Europe/Paris:20260830T050000
-SUMMARY:🔴 S14 · ALPES #2 NUIT — 30km +1500m (21h)
-DESCRIPTION:SÉANCE MAJEURE\n⌚ GARMIN (mode Ultra batterie): FC≤160. 
- Bâtons. Descentes -20%. Cola 1h. Gels+électrolytes /40min.\n\nPENDANT:
-  gels + électrolytes
+UID:antoine-utmb-2026-v9-s17-20260916-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:🟢 S17 · 🚴 Vélo Z2 — 1h
+DESCRIPTION:🚴 Z2 · FC < 145 · Bois de Boulogne\n🥤 POST: Whey 25g si
+  >60min\n💊 SOIR: ZMB\n\n🩹 Périostite : terrain souple only · glace
+  15min après · douleur lendemain matin = boussole · course ÷2 tant que
+  non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s14-dim-ench
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260830T100000
-DTEND;TZID=Europe/Paris:20260830T121500
-SUMMARY:🏔 S14 · Enchaînement post-nuit — 15km +700m
-DESCRIPTION:simule km 80-100\n⌚ GARMIN: Course\, écran FC. Cible 139-1
- 53. Alerte >155. Mode fantôme.\n\n🥤 Whey 30g + Créatine 5g (reprend
- re)
+UID:antoine-utmb-2026-v9-s17-20260917-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:🟢 S17 · Course légère — 8km Z2
+DESCRIPTION:\n\n🩹 Périostite : terrain souple only · glace 15min aprè
+ s · douleur lendemain matin = boussole · course ÷2 tant que non résorb
+ é
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s15-mar-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260901T120000
-DTEND;TZID=Europe/Paris:20260901T130200
-SUMMARY:🟢 S15 · Footing — 10km
-DESCRIPTION:FC<143\n⌚ GARMIN: FC<140 STRICT. Récup active. Mode fantô
- me.
+UID:antoine-utmb-2026-v9-s17-20260918-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:🟢 S17 · 🧘 Mobilité légère + kiné
+DESCRIPTION:🥤 AVANT: Collagène 10g + citron\n💊 SOIR: ZMB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s15-jeu-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260903T190000
-DTEND;TZID=Europe/Paris:20260903T202000
-SUMMARY:🔴 S15 · Course — 13km
-DESCRIPTION:FC 139-152\n⌚ GARMIN: Course\, écran FC. Cible 139-153. Al
- erte >155. Mode fantôme.\n\n🥤 AVANT: Collagène 10g+citron\n🥤 POS
- T si >60min: Whey 25g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s17-20260919-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:🔴 S17 · Dernière sortie test — 12km +200m
+DESCRIPTION:Vérifier jambe sur D+ léger · terrain souple\n\n🥤 AVANT: 
+ Collagène 10g + citron\n🥤 POST(30min): Whey 30g + Créatine 5g\n💊 S
+ OIR: ZMB\n\n🩹 Périostite : terrain souple only · glace 15min après 
+ · douleur lendemain matin = boussole · course ÷2 tant que non résorbé
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s15-ven-mob
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260904T061000
-DTEND;TZID=Europe/Paris:20260904T065000
-SUMMARY:🧘 S15 · MOBILITÉ COMPLÈTE
-DESCRIPTION:🧘 MOBILITÉ 40min:\nFoam roller 15min: quadriceps 4min·mo
- llets 3min·IT band 2min·psoas 2min\nMobilité 15min: hip circles·90/9
- 0 hanche·dorsiflexion cheville·rotation thoracique\nÉtirements 10min:
-  psoas·ischio·mollets·piriforme (45-60s)\n\n🥤 AVANT: Collagène 10
- g+citron\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s17-20260920-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:🟢 S17 · 🚴 Vélo récup — 45min
+DESCRIPTION:\n\n🩹 Périostite : terrain souple only · glace 15min aprè
+ s · douleur lendemain matin = boussole · course ÷2 tant que non résorb
+ é
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s15-sam-trail
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260905T080000
-DTEND;TZID=Europe/Paris:20260905T104500
-SUMMARY:🟢 S15 · Trail plaisir — 22km
-DESCRIPTION:allure libre\n⌚ GARMIN (Course\, écran FC): FC 139-155. Mo
- ntées: marche si >8%. Descentes 175+ spm. Alerte FC 158. 80g/h.
+UID:antoine-utmb-2026-v9-s18-20260921-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:🔴 S18 · Activation + CHECK MATÉRIEL
+DESCRIPTION:☑ Frontale 1500+ ☑ Secours ☑ Batterie ☑ Bâtons ☑ Sac
+  ☑ Gels ☑ Chaussures · PAS Créatine\n\nPAS Créatine
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s16-mar-test
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260908T190000
-DTEND;TZID=Europe/Paris:20260908T205000
-SUMMARY:🔴 S16 · TEST FINAL allure+nutrition — 18km
-DESCRIPTION:PRIORITAIRE · 3×10min allure cible\n⌚ GARMIN: Échauffeme
- nt 10min → allure course 6:00-7:00/km FC<155 → calme 10min. Tester n
- utrition course.\nNutrition IDENTIQUE course\n\n🥤 AVANT: Collagène 1
- 0g+citron\n🥤 POST si >60min: Whey 25g\n💊 SOIR: ZMB
+UID:antoine-utmb-2026-v9-s18-20260922-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:🟢 S18 · Footing activation — 6km
+DESCRIPTION:FC<148 · vérifier jambe
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s16-mer-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260909T190000
-DTEND;TZID=Europe/Paris:20260909T202500
-SUMMARY:🟢 S16 · Z2 + tapis 12% — 14km
-DESCRIPTION:\n⌚ GARMIN: Course\, écran FC. Cible 139-153. Alerte >155.
-  Mode fantôme.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s16-jeu-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260910T190000
-DTEND;TZID=Europe/Paris:20260910T201200
-SUMMARY:🟢 S16 · Footing récup — 12km
-DESCRIPTION:FC<143\n⌚ GARMIN: FC<140 STRICT. Récup active. Mode fantô
- me.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s16-ven-mob
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260911T061000
-DTEND;TZID=Europe/Paris:20260911T065000
-SUMMARY:🧘 S16 · MOBILITÉ pré-sortie finale
-DESCRIPTION:🧘 MOBILITÉ 40min:\nFoam roller 15min: quadriceps 4min·mo
- llets 3min·IT band 2min·psoas 2min\nMobilité 15min: hip circles·90/9
- 0 hanche·dorsiflexion cheville·rotation thoracique\nÉtirements 10min:
-  psoas·ischio·mollets·piriforme (45-60s)\n\n🥤 AVANT: Collagène 10
- g+citron\n💊 SOIR: ZMB
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s16-sam-finale
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260912T050000
-DTEND;TZID=Europe/Paris:20260912T120000
-SUMMARY:🔴 S16 · SORTIE FINALE — 40km +1800m
-DESCRIPTION:DERNIÈRE GROSSE SORTIE (J-13) · départ 5h · équipement r
- ace\n⌚ GARMIN (Course\, écran FC): FC 139-155. Montées: marche si >8
- %. Descentes 175+ spm. Alerte FC 158. 80g/h.\n⚠️ STOP Créatine apr
- ès\n🥤 POST: Whey 30g + Créatine 5g (DERNIÈRE)
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s16-dim-ench
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260913T080000
-DTEND;TZID=Europe/Paris:20260913T094500
-SUMMARY:🟢 S16 · Dernier enchaînement — 15km +600m
-DESCRIPTION:dernier effort du plan · juste finir\n⌚ GARMIN: Course\, 
- écran FC. Cible 139-153. Alerte >155. Mode fantôme.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s17-lun-gym
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260915T061000
-DTEND;TZID=Europe/Paris:20260915T065000
-SUMMARY:📉 S17 · Salle affûtage (-40%)
-DESCRIPTION:⚠️ ZÉRO Nordic hamstring lourd\n🥤 Collagène · Whey 
- 25g · PAS Créatine · ZMB
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s17-mar-tempo
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260916T190000
-DTEND;TZID=Europe/Paris:20260916T202000
-SUMMARY:🔴 S17 · 13km avec 2×5min tempo
-DESCRIPTION:maintien neuro\n⌚ GARMIN: Échauffement 12min → ×2 (temp
- o 5min FC<162 + récup 3min) → calme 8min. NE PAS dépasser Z4.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s17-jeu-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260918T190000
-DTEND;TZID=Europe/Paris:20260918T201500
-SUMMARY:🟢 S17 · Course légère — 12km Z2
-DESCRIPTION:jambes lourdes = NORMAL\n⌚ GARMIN: Course\, écran FC. Cibl
- e 139-153. Alerte >155. Mode fantôme.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s17-ven-mob
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260919T061000
-DTEND;TZID=Europe/Paris:20260919T064000
-SUMMARY:🧘 S17 · Mobilité légère 30min
-DESCRIPTION:foam roller doux\n🥤 AVANT: Collagène 10g+citron\n💊 SOI
- R: ZMB
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s17-sam-trail
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260920T080000
-DTEND;TZID=Europe/Paris:20260920T095500
-SUMMARY:🟢 S17 · Trail 16km +400m
-DESCRIPTION:allure confort · 1 gel\n⌚ GARMIN (Course\, écran FC): FC 
- 139-155. Montées: marche si >8%. Descentes 175+ spm. Alerte FC 158. 80g
- /h.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s17-dim-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260921T090000
-DTEND;TZID=Europe/Paris:20260921T094000
-SUMMARY:🟢 S17 · Footing 6km + foulées
-DESCRIPTION:4×80m\n⌚ GARMIN: FC<140 STRICT. Récup active. Mode fantô
- me.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s18-lun-check
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260922T061000
-DTEND;TZID=Europe/Paris:20260922T065000
-SUMMARY:💪 S18 · Salle activation + CHECK MATÉRIEL
-DESCRIPTION:☑ Frontale 1500+ lumens (batterie neuve) ☑ Secours ☑ Ba
- tterie externe ☑ Bâtons ☑ Veste ☑ Sac race ☑ Gels testés ☑ C
- haussures rodées\n⚠️ PAS de Créatine
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s18-mar-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260923T080000
-DTEND;TZID=Europe/Paris:20260923T085000
-SUMMARY:🟢 S18 · Footing activation — 8km
-DESCRIPTION:FC<148 · léger\n⌚ GARMIN: FC<140 STRICT. Récup active. M
- ode fantôme.
-END:VEVENT
-BEGIN:VEVENT
-UID:antoine-utmb-2026-s18-mer-run
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260924T080000
-DTEND;TZID=Europe/Paris:20260924T083500
+UID:antoine-utmb-2026-v9-s18-20260923-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
 SUMMARY:🟢 S18 · Activation 5km + foulées
-DESCRIPTION:4×80m progressives\n⌚ GARMIN: FC<140 STRICT. Récup active
- . Mode fantôme.
+DESCRIPTION:4×80m
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s18-jeu-nice
-DTSTAMP:20260803T183735Z
+UID:antoine-utmb-2026-v9-s18-20260924-0
+DTSTAMP:20260826T070000Z
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20260925
-SUMMARY:🚗 S18 · Départ pour Nice — Repos
-DESCRIPTION:Dossard · repas glucides · préparer sac · coucher tôt\n
- ⚠️ DERNIER ZMB ce soir
+SUMMARY:🔴 S18 · Départ Nice — Repos
+DESCRIPTION:Dossard · repas glucides · DERNIER ZMB
 END:VEVENT
 BEGIN:VEVENT
-UID:antoine-utmb-2026-s18-utmb
-DTSTAMP:20260803T183735Z
-DTSTART;TZID=Europe/Paris:20260925T200000
-DTEND;TZID=Europe/Paris:20260927T040000
-SUMMARY:🏁 UTMB NICE 100M — DÉPART AURON 🔥
-DESCRIPTION:159km · ~8200m D+ · Objectif 32h\n⌚ GARMIN (mode Expédit
- ion/batterie max):\n🔴 FC≤155 les 6 premières heures\n🟡 Marcher 
- 100% montées >8%\n🍌 Alerte nutrition /40min — 80g/h\n🔵 Descente
- s 175+ spm\nFrontale + secours + batterie externe\n\nLa course commence 
- au km 100. BONNE COURSE ANTOINE 🔥\n🥤 POST-ARRIVÉE: Whey 30g + Cr
- éatine 5g
+UID:antoine-utmb-2026-v9-s18-20260925-0
+DTSTAMP:20260826T070000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:🔴 S18 · 🏁 UTMB NICE 100M — DÉPART AURON 🔥
+DESCRIPTION:159km · ~8200m D+ · 32h\n🔴 FC≤155 les 6 premières heure
+ s\n🟡 Marcher 100% montées >8%\n🍌 80g/h · 🔵 Descentes 175+ spm\n
+ 🩹 Surveiller la jambe — sécurité avant tout\nBONNE COURSE ANTOINE 
+ 🔥\n\n🥤 POST-ARRIVÉE(30min): Whey 30g + Créatine 5g — REPRENDRE\n
+ 💊 SOIR: ZMB
 END:VEVENT
 END:VCALENDAR
